@@ -6,6 +6,10 @@
 
 **PARTNER CLASS ID:** 28
 
+## TASK 1:
+
+URL: https://github.com/Apoorvag2597/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/ICP1/SOURCE/TASK%201
+
 ## TASK 2:
 
 URL: https://github.com/Apoorvag2597/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/ICP1/SOURCE/GoogleTask
